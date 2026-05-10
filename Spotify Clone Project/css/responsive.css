@@ -1,0 +1,131 @@
+@media (max-width: 1200px) {
+  .cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .app-container {
+    grid-template-columns: 240px 1fr;
+  }
+  .search-container {
+    width: 280px;
+  }
+  .quick-picks {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+  #visualizer {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto auto;
+    gap: 8px;
+  }
+  .sidebar {
+    position: fixed;
+    left: -280px;
+    top: 0;
+    bottom: 0;
+    width: 280px;
+    z-index: 50;
+    border-radius: 0;
+    transition: left var(--transition-normal);
+  }
+  .sidebar.open {
+    left: 0;
+  }
+  .sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 40;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--transition-normal);
+  }
+  .sidebar-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .main-header {
+    padding: 12px 16px;
+  }
+  .content-scroll {
+    padding: 0 16px 16px;
+  }
+  .search-container {
+    width: auto;
+    flex: 1;
+  }
+  .player {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    padding: 12px 16px;
+    height: auto;
+  }
+  .player-left,
+  .player-right {
+    justify-content: space-between;
+  }
+  .player-right {
+    justify-content: flex-end;
+  }
+  .player-center {
+    grid-row: 2;
+    max-width: 100%;
+  }
+  .cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 16px;
+  }
+  .music-card {
+    padding: 12px;
+  }
+  .card-cover {
+    margin-bottom: 12px;
+  }
+  .card-title {
+    font-size: 14px;
+  }
+  .card-subtitle {
+    font-size: 12px;
+  }
+  .hero-title {
+    font-size: 24px;
+  }
+  .block-header h2 {
+    font-size: 20px;
+  }
+  .quick-picks {
+    grid-template-columns: 1fr;
+  }
+  .volume-container {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .header-nav {
+    display: none;
+  }
+  .player-cover {
+    width: 48px;
+    height: 48px;
+  }
+  .player-title {
+    font-size: 13px;
+  }
+  .player-artist {
+    font-size: 11px;
+  }
+  .logo-text {
+    font-size: 20px;
+  }
+}
